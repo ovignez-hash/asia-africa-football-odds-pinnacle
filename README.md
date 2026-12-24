@@ -6,6 +6,8 @@ The full file: 17,689 football matches from 7 leagues of Asia and Africa, from t
 
 ⚽ **[→ Get the full dataset on Whop](https://whop.com/oliviersportsdata/asia-africa-football-opening-closing-odds/?utm_source=github&utm_medium=repo&utm_campaign=asia_africa_open_close&utm_content=whop_readme_top)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/gxvqou?utm_source=github&utm_medium=repo&utm_campaign=asia_africa_open_close&utm_content=readme_top) — monthly updates available
 
+🎯 **Only need one league?** The [Saudi Pro League](https://whop.com/oliviersportsdata/saudi-pro-league-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=asia_africa_open_close&utm_content=one_saudi_pro_league_top) is also sold on its own: see [the table below](#one-competition-at-a-time).
+
 ---
 
 ## What's in this sample
@@ -40,6 +42,18 @@ df = pd.read_csv("opening_closing_sample/Asia_Africa_Opening_Closing_Odds_Sample
 - South Korea: K League 1 (2,272)
 - Tunisia: Tunisian Ligue Professionnelle 1 (1,998)
 
+## One competition at a time
+
+The Saudi Pro League is also sold on its own: one file for the match odds, another for the corners. Monthly updates are available for each file.
+
+| Competition | Opening & closing odds | Corners odds |
+|---|---|---|
+| Saudi Pro League | [Whop](https://whop.com/oliviersportsdata/saudi-pro-league-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=asia_africa_open_close&utm_content=one_saudi_pro_league_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/mlnumk?utm_source=github&utm_medium=repo&utm_campaign=asia_africa_open_close&utm_content=one_saudi_pro_league_gumroad) | [Whop](https://whop.com/oliviersportsdata/saudi-pro-league-corners-odds-pinnacle-2022-2026/?utm_source=github&utm_medium=repo&utm_campaign=asia_africa_open_close&utm_content=corners_saudi_pro_league_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/ykihxb?utm_source=github&utm_medium=repo&utm_campaign=asia_africa_open_close&utm_content=corners_saudi_pro_league_gumroad) |
+
+- **Opening & closing odds**: from the 2020/21 season, Pinnacle, Bet365, 1xBet and Unibet at the opening and at the closing, Betfair Exchange at the closing. 1X2, Over/Under goals and Asian handicap, each price with its time (UTC).
+- **Corners odds**: from the 2022/23 season, Pinnacle's opening and closing odds with their times, next to the count the bets were settled on. Free sample: [25 matches, 21 competitions](https://github.com/ovignez-hash/football-corners-cards-odds-pinnacle).
+- This pack goes further back, to August 2016, and its five books are not exactly the same: Betsson and Betfair Sportsbook instead of 1xBet and Betfair Exchange.
+
 ## Coverage, book by book (full file)
 
 Matches with a closing price, and median time of the first and last 1X2 price before kickoff.
@@ -67,7 +81,7 @@ Stated up front rather than discovered after paying.
 - Bet365's Over/Under since October 26, 2025: the source often shifted the line by 0.25 goal. 62 openings and closings were corrected against Pinnacle and Betsson; 69 others could not be checked and are kept as published.
 - Odds settle on the 90 minutes: extra time is in separate columns.
 - The data starts on August 28, 2016, so the seasons under way on that date are incomplete. It runs through November 30, 2026.
-- No corners, cards, player props or match statistics here: corners and cards are in separate files.
+- No corners, cards, player props or match statistics here: corners and cards are in [separate files, one per competition](#one-competition-at-a-time).
 
 ## One real match
 
