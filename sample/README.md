@@ -5,7 +5,7 @@ closing prices with their times, corners, snapshots of other bookmakers, team st
 statistics. All tables join on `Match_ID`.
 
 **The file on sale for Asia & Africa Football is a different one**: one row per match, with the opening and closing odds of Pinnacle, Bet365,
-Unibet, Betfair and Betsson. Its free sample is in `../opening_closing_sample/`: **[→ Get the opening & closing file on Gumroad](https://sportsdataolivier.gumroad.com/l/gxvqou?utm_source=github&utm_medium=sample_readme&utm_campaign=asia_africa_open_close&utm_content=custom_files)**.
+Unibet, Betfair and Betsson. Its free sample is in `../opening_closing_sample/`: **[→ Get the opening & closing file on Whop](https://whop.com/oliviersportsdata/asia-africa-football-opening-closing-odds/?utm_source=github&utm_medium=sample_readme&utm_campaign=asia_africa_open_close&utm_content=whop_custom_files)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/gxvqou?utm_source=github&utm_medium=sample_readme&utm_campaign=asia_africa_open_close&utm_content=custom_files).
 
 **To order the tables of this folder**, send your list (competitions, seasons, bookmakers, markets) to
 contact@oliviersportsdata.com: I confirm the coverage first, then build the file from the same data, with the same checks.
@@ -41,7 +41,7 @@ contact@oliviersportsdata.com: I confirm the coverage first, then build the file
 | AsiaAfrica_Opening_Closing_Odds.csv / .xlsx | 20 | match: opening and closing price with its time, per bookmaker and market, corners included | CSV + XLSX |
 | AsiaAfrica_Team_Stats.csv / .xlsx | 40 | match x team | CSV + XLSX |
 | AsiaAfrica_Coverage.csv / .xlsx | 78 | competition x season: what my records hold, in %, up to September 30, 2026 | CSV + XLSX |
-| odds_timestamped/AsiaAfrica_Odds_Timestamped_<CODE>.csv.gz | 45,192 | price update (bookmaker x market x time) | 7 gzip CSV |
+| odds_timestamped/AsiaAfrica_Odds_Timestamped_<CODE>.csv.gz | 44,243 | price update (bookmaker x market x time) | 7 gzip CSV |
 | bookmaker_snapshots/AsiaAfrica_Bookmaker_Snapshots_<CODE>.csv.gz | 1,300 | snapshot of another bookmaker (match x book x market x snapshot) | 7 gzip CSV |
 | events/AsiaAfrica_Events_<CODE>.csv.gz | 660 | match event | 7 gzip CSV |
 | lineups/AsiaAfrica_Lineups_<CODE>.csv.gz | 535 | player in a match squad | 7 gzip CSV |
@@ -53,6 +53,7 @@ Comma-separated, UTF-8 with BOM, "." decimals.
 ## Corrected on December 24, 2026
 
 - 570 timestamped quotes out of 45,751 are taken out or corrected: old prices sent again during the match, and Bet365 totals listed under a line 0.25 goal off.
+- Betfair: until December 17, 2025 the source recorded two price lists one after the other. Only the main one, with the better prices, is kept: 949 quotes are taken out.
 - Left empty because the price was too old or contradicted by the other bookmakers: Betfair closing on 1 match; Betsson closing on 1 match.
 - 134 snapshots of the other bookmakers out of 1,360 are taken out or corrected: a sign reversed on the handicap, a book whose feed had become unreliable, or a time counted from a wrong kickoff.
 - Kickoff of Qingdao West Coast - Wuhan Three Towns: the match was played on March 2, 2025; the time was wrong at the source.
