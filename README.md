@@ -28,7 +28,7 @@ df = pd.read_csv("opening_closing_sample/Asia_Africa_Opening_Closing_Odds_Sample
 |---|---|
 | Matches | 17,689 |
 | Competitions | 7 leagues |
-| Prices | 832,082, decimal, each with its time (UTC) |
+| Prices | 832,079, decimal, each with its time (UTC) |
 | Columns | 142 |
 | Format | One CSV, one Excel workbook per competition, README, list of the fixtures left out |
 
@@ -48,8 +48,8 @@ Matches with a closing price, and median time of the first and last 1X2 price be
 |---|---|---:|---:|---:|---:|---:|
 | Pinnacle | Sep 2018 | 13,236 | 13,261 | 5,516 | 36 hours | 4 minutes |
 | Bet365 | Aug 2016 | 17,052 | 16,985 | 16,972 | 3 days | 22 minutes |
-| Unibet | Apr 2017 | 15,418 | 15,518 | – | 24 hours | 1.7 hours |
-| Betfair (Sportsbook) | Nov 2023 | 3,629 | – | – | 4 days | 6 minutes |
+| Unibet | Apr 2017 | 15,419 | 15,518 | – | 24 hours | 1.7 hours |
+| Betfair (Sportsbook) | Nov 2023 | 3,627 | – | – | 4 days | 11 minutes |
 | Betsson | Jul 2022 | 7,059 | 5,334 | – | 30 hours | 10 minutes |
 
 ## Said plainly
@@ -60,7 +60,7 @@ Stated up front rather than discovered after paying.
 - Known gaps, with no price or almost none: Pinnacle from August 22 to December 7, 2023; Betfair from October 22, 2024 to September 15, 2025. From late June to August 23, 2026, only Bet365 has prices, without its half-time 1X2.
 - The opening is the first price recorded, not always the first one published. Median on the 1X2: Bet365 3 days before kickoff, Pinnacle 36 hours, Betfair 4 days, Unibet 24 hours, Betsson 30 hours.
 - One opening and one closing price per market, not every move in between. No live odds.
-- Betfair is the Sportsbook, not the Exchange: 1X2 only. Unibet and Betsson: 1X2 and Over/Under, no handicap.
+- Betfair is the Sportsbook, not the Exchange: 1X2 only. Until December 17, 2025 the source recorded two Betfair price lists one after the other: only the main one, with the better prices, is used. Unibet and Betsson: 1X2 and Over/Under, no handicap.
 - Half-time markets: Bet365 only. Over/Under from December 2016 (none from November 2019 to August 2020), 1X2 from January 2018, handicap from August 2020.
 - 218 matches have no price at all: they stay in the file with their score.
 - 1 match was interrupted and finished on another day, and the feed has no price from before the first kickoff: its odds are left empty. The README lists it.
